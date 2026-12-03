@@ -1,0 +1,17 @@
+column,missing,pct
+participant_id,0,0.0
+organization,0,0.0
+age_group,0,0.0
+gender,0,0.0
+role,0,0.0
+technical_background,0,0.0
+received_security_training,0,0.0
+months_since_training,318,25.5
+security_awareness_score,0,0.0
+security_behavior_score,0,0.0
+normal_condition_click_rate,0,0.0
+mild_pressure_click_rate,0,0.0
+high_pressure_click_rate,0,0.0
+risk_score,0,0.0
+risk_band,0,0.0
+high_risk,0,0.0

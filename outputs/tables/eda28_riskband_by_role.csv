@@ -1,0 +1,6 @@
+role,Low,Medium,High
+Administrative,0.479,0.449,0.072
+Management,0.381,0.496,0.122
+Other,0.466,0.425,0.11
+Professional,0.45,0.458,0.092
+Technical,0.454,0.438,0.109

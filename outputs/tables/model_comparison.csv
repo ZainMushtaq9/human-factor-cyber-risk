@@ -1,0 +1,4 @@
+model,accuracy,balanced_accuracy,f1_macro,roc_auc
+random_forest,0.96,0.9579,0.9579,0.9938
+logistic_regression,0.952,0.9457,0.9491,0.9947
+majority_baseline,0.612,0.5,0.3797,0.5

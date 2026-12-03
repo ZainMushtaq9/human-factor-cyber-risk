@@ -1,0 +1,20 @@
+feature,importance
+technical_background,0.6537
+security_awareness_score,0.1504
+security_behavior_score,0.073
+months_since_training,0.0365
+age_group_35-44,0.0126
+age_group_55+,0.0075
+gender_Female,0.0071
+role_Professional,0.0071
+gender_Male,0.007
+role_Technical,0.0069
+age_group_25-34,0.006
+age_group_18-24,0.0059
+received_security_training,0.0055
+age_group_45-54,0.0054
+role_Management,0.0049
+role_Administrative,0.0041
+gender_Non-binary,0.0029
+role_Other,0.0025
+gender_Prefer not to say,0.001

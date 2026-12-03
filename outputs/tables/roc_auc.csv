@@ -1,0 +1,3 @@
+model,roc_auc
+random_forest,0.9938
+logistic_regression,0.9947

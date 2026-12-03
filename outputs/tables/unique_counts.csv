@@ -1,0 +1,17 @@
+column,unique_values
+participant_id,1247
+organization,12
+age_group,5
+gender,4
+role,5
+technical_background,2
+received_security_training,2
+months_since_training,24
+security_awareness_score,1106
+security_behavior_score,1247
+normal_condition_click_rate,1247
+mild_pressure_click_rate,1247
+high_pressure_click_rate,1229
+risk_score,1247
+risk_band,3
+high_risk,2
