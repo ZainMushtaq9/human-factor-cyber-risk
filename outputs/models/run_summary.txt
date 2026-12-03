@@ -1,0 +1,12 @@
+dataset: participant survey, 1247 rows, 13 columns
+target: high_risk (high-pressure click rate >= 0.5), 761 positive, 61.0 percent
+risk score: 100 * (0.5*high + 0.3*mild + 0.2*normal click rate), bands Low <40, Medium 40-60, High >60
+split: 80/20 stratified, seed 42 -> train 997, test 250
+features: demographics, role, technical background, training, awareness and behaviour scores
+click-rate columns excluded from features (circular with target, r=0.999)
+random forest test accuracy: 0.9600
+logistic regression test accuracy: 0.9520
+majority baseline test accuracy: 0.6120
+random forest ROC-AUC: 0.9938
+5-fold CV mean accuracy (random forest, train set): 0.9518
+top feature: technical_background (0.6537)
